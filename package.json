@@ -1,0 +1,21 @@
+{
+  "name": "qijing-Atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "栖境 · 珍稀濒危动物资源互通平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
